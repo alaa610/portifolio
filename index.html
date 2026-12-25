@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AMIN ESSEILY — Performance Marketing</title>
+    <meta
+      name="description"
+      content="Portfolio of Amin Esseily — Performance Marketing, Media Buyer & Growth Marketer."
+    />
+    <link rel="preload" as="image" href="./frames/ezgif-frame-001.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="scroll-canvas" aria-hidden="true"></canvas>
+
+    <div class="site-shell">
+      <header class="site-header" id="site-header">
+        <div class="container header-inner">
+          <a href="#home" class="brand" aria-label="Amin Esseily Home">AMIN</a>
+
+          <nav class="main-nav" aria-label="Primary Navigation">
+            <a href="#home" class="nav-link is-active">Home</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#results" class="nav-link">Results</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <div class="header-actions">
+            <a href="#contact" class="pill-btn pill-btn--light pill-btn--sm">
+              <span>Hire Me</span>
+              <span class="pill-btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <button
+              type="button"
+              class="menu-toggle"
+              id="menu-toggle"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+            >
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mobile-nav" id="mobile-nav" hidden>
+          <div class="container mobile-nav__inner">
+            <a href="#home" class="mobile-nav__link">Home</a>
+            <a href="#services" class="mobile-nav__link">Services</a>
+            <a href="#about" class="mobile-nav__link">About</a>
+            <a href="#results" class="mobile-nav__link">Results</a>
+            <a href="#contact" class="mobile-nav__link">Contact</a>
+            <a href="#contact" class="pill-btn pill-btn--accent mobile-nav__cta">
+              <span>Hire Me</span>
+              <span class="pill-btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- 1. HERO SECTION -->
+        <section class="hero" id="home">
+          <div class="container hero-inner">
+            <div class="hero-grid">
+              <div class="hero-left">
+                <p class="hero-intro">Hi, I am AMIN ESSEILY</p>
+                <h1 class="hero-title">
+                  Performance
+                  <span>Marketing</span>
+                </h1>
+                <div class="hero-cta-group">
+                  <a href="#contact" class="pill-btn pill-btn--light">
+                    <span>Hire Me</span>
+                    <span class="pill-btn__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                  </a>
+                  <a
+                    href="#cv-placeholder"
+                    class="pill-btn pill-btn--ghost"
+                    data-temp-link="cv"
+                  >
+                    <span>Download CV</span>
+                    <span class="pill-btn__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                        <path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="hero-right">
+                <div class="hero-stats" aria-label="Key Performance Highlights">
+                  <div class="hero-stat">
+                    <span class="hero-stat__value">50+</span>
+                    <span class="hero-stat__label">Global Clients</span>
+                  </div>
+                  <div class="hero-stat">
+                    <span class="hero-stat__value">4.5x</span>
+                    <span class="hero-stat__label">Average Winning Campaigns</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-index" aria-label="Core Expertise Quick Links">
+              <a href="#service-meta" class="hero-index__item">
+                <span class="hero-index__num">#01</span>
+                <span class="hero-index__name">Meta Ads Scaling</span>
+              </a>
+              <a href="#service-creative" class="hero-index__item">
+                <span class="hero-index__num">#02</span>
+                <span class="hero-index__name">Creative Strategy</span>
+              </a>
+              <a href="#service-data" class="hero-index__item">
+                <span class="hero-index__num">#03</span>
+                <span class="hero-index__name">Data Analysis &amp; Reporting</span>
+              </a>
+              <a href="#service-funnel" class="hero-index__item">
+                <span class="hero-index__num">#04</span>
+                <span class="hero-index__name">Funnel Optimization</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- INDUSTRIES STRIP (Matching reference rounded dark trust band) -->
+        <section class="industries-band" aria-label="Industries and Niches">
+          <div class="container industries-band__inner">
+            <p class="industries-band__label">Industries &amp; Core Niches</p>
+            <ul class="industries-band__list">
+              <li>Real Estate</li>
+              <li>Interior Design</li>
+              <li>Industrial &amp; Steel</li>
+              <li>E-commerce</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 2. SERVICES & CORE EXPERTISE -->
+        <section class="section services-section" id="services">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-header__left">
+                <p class="eyebrow">Services &amp; Core Expertise</p>
+                <h2 class="section-title">
+                  Precision Media Buying Built for Scale
+                </h2>
+              </div>
+              <div class="section-header__right">
+                <p class="section-subtitle">
+                  Full-funnel performance systems combining creative psychology, structured budget scaling, and BIS-driven analytics.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-grid">
+              <article class="service-card" id="service-meta">
+                <div class="service-card__top">
+                  <span class="service-card__num">#01</span>
+                  <span class="service-card__tag">Paid Social</span>
+                </div>
+                <h3 class="service-card__title">Meta Ads Scaling</h3>
+                <p class="service-card__desc">
+                  Maximizing revenue by aggressively scaling winning campaigns. I utilize advanced testing frameworks and budget management (CBO/ABO) to increase spend sustainably while maintaining a stable and profitable ROAS.
+                </p>
+              </article>
+
+              <article class="service-card" id="service-creative">
+                <div class="service-card__top">
+                  <span class="service-card__num">#02</span>
+                  <span class="service-card__tag">Ad Direction</span>
+                </div>
+                <h3 class="service-card__title">Creative Strategy</h3>
+                <p class="service-card__desc">
+                  Developing high-converting ad angles and hooks. I analyze competitor benchmarks and audience psychology to guide the creative process, ensuring our visual assets stop the scroll and drive action.
+                </p>
+              </article>
+
+              <article class="service-card" id="service-data">
+                <div class="service-card__top">
+                  <span class="service-card__num">#03</span>
+                  <span class="service-card__tag">BIS Intelligence</span>
+                </div>
+                <h3 class="service-card__title">Data Analysis &amp; Reporting</h3>
+                <p class="service-card__desc">
+                  Leveraging my BIS background to transform raw data into actionable insights. I build comprehensive reports tracking key performance metrics (KPIs) to back every campaign decision with solid, data-driven evidence.
+                </p>
+              </article>
+
+              <article class="service-card" id="service-funnel">
+                <div class="service-card__top">
+                  <span class="service-card__num">#04</span>
+                  <span class="service-card__tag">Conversion CRO</span>
+                </div>
+                <h3 class="service-card__title">Funnel Optimization</h3>
+                <p class="service-card__desc">
+                  Optimizing the entire customer journey, from first impression to conversion. I identify bottlenecks in the marketing funnel to lower customer acquisition costs (CAC) and improve conversion rates.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. ABOUT ME & SKILLS -->
+        <section class="section about-section" id="about">
+          <div class="container">
+            <div class="about-grid">
+              <div class="about-left">
+                <p class="eyebrow">About Me &amp; Skills</p>
+                <h2 class="section-title section-title--lg">
+                  Data-Driven Media Buyer &amp; Growth Marketer.
+                </h2>
+                <div class="about-actions">
+                  <a
+                    href="#cv-placeholder"
+                    class="pill-btn pill-btn--accent"
+                    data-temp-link="cv"
+                  >
+                    <span>Download CV</span>
+                    <span class="pill-btn__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="about-right">
+                <p class="about-bio">
+                  Motivated Business Information Systems graduate and Performance Media Buyer. Experienced in optimizing business processes and managing digital advertising campaigns through data-driven insights. Skilled in data reporting, audience targeting, and decision support systems to drive measurable business impact and maximize ROI.
+                </p>
+
+                <div class="skills-list" aria-label="Core Platform Proficiency">
+                  <div class="skill-item" data-skill="100">
+                    <div class="skill-item__header">
+                      <span class="skill-item__name">Meta Ads</span>
+                      <span class="skill-item__pct">100%</span>
+                    </div>
+                    <div class="skill-track" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Meta Ads proficiency">
+                      <div class="skill-fill" style="--skill-pct: 100%"></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-item" data-skill="85">
+                    <div class="skill-item__header">
+                      <span class="skill-item__name">Google Ads</span>
+                      <span class="skill-item__pct">85%</span>
+                    </div>
+                    <div class="skill-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Google Ads proficiency">
+                      <div class="skill-fill" style="--skill-pct: 85%"></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-item" data-skill="85">
+                    <div class="skill-item__header">
+                      <span class="skill-item__name">TikTok Ads</span>
+                      <span class="skill-item__pct">85%</span>
+                    </div>
+                    <div class="skill-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="TikTok Ads proficiency">
+                      <div class="skill-fill" style="--skill-pct: 85%"></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-item" data-skill="60">
+                    <div class="skill-item__header">
+                      <span class="skill-item__name">Ad Copywriting</span>
+                      <span class="skill-item__pct">60%</span>
+                    </div>
+                    <div class="skill-track" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="Ad Copywriting proficiency">
+                      <div class="skill-fill" style="--skill-pct: 60%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. RESULTS & CASE STUDIES -->
+        <section class="section results-section" id="results">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-header__left">
+                <p class="eyebrow">Results &amp; Case Studies</p>
+                <h2 class="section-title">
+                  Verified Campaign Performance
+                </h2>
+              </div>
+              <div class="section-header__right">
+                <div class="filter-bar" role="tablist" aria-label="Filter case studies by sector">
+                  <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+                    All Campaigns (6)
+                  </button>
+                  <button type="button" class="filter-btn" data-filter="design" role="tab" aria-selected="false">
+                    Design &amp; Sales
+                  </button>
+                  <button type="button" class="filter-btn" data-filter="steel" role="tab" aria-selected="false">
+                    Industrial &amp; Steel
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cases-grid">
+              <!-- 1. Elbian Designs -->
+              <article class="case-card" data-category="design">
+                <div class="case-card__head">
+                  <div>
+                    <span class="case-card__index">Case Study 01</span>
+                    <h3 class="case-card__title">Elbian Designs Sales Campaign</h3>
+                  </div>
+                  <div class="case-card__spend">
+                    <span>Spend</span>
+                    <strong>1,080 EGP</strong>
+                  </div>
+                </div>
+
+                <div class="case-kpis">
+                  <div class="kpi-box kpi-box--highlight">
+                    <span class="kpi-box__val">279</span>
+                    <span class="kpi-box__lbl">Messaging Conversations</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">3.87 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Message</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">0.74 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Click (CPC)</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">3.84%</span>
+                    <span class="kpi-box__lbl">CTR</span>
+                  </div>
+                </div>
+
+                <div class="case-details">
+                  <div class="case-block">
+                    <h4>Goals</h4>
+                    <p>Drive maximum sales inquiries via messages at lowest possible cost.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Strategy</h4>
+                    <ul>
+                      <li><strong>High-CTR Visuals:</strong> Designed thumb-stopping ad creative.</li>
+                      <li><strong>Laser-Focused Targeting:</strong> Segmented high-intent design audiences.</li>
+                    </ul>
+                  </div>
+                  <div class="case-impact">
+                    <h4>Business Impact</h4>
+                    <p>Generated 279 potential buyers with an ultra-low budget maximizing creative-audience alignment.</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 2. Hub Co. -->
+              <article class="case-card" data-category="design">
+                <div class="case-card__head">
+                  <div>
+                    <span class="case-card__index">Case Study 02</span>
+                    <h3 class="case-card__title">Hub Co. Interior Design Campaign</h3>
+                  </div>
+                  <div class="case-card__spend">
+                    <span>Spend</span>
+                    <strong>3,585.13 EGP</strong>
+                  </div>
+                </div>
+
+                <div class="case-kpis">
+                  <div class="kpi-box kpi-box--highlight">
+                    <span class="kpi-box__val">622</span>
+                    <span class="kpi-box__lbl">Messaging Conversations</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">5.76 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Message</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">0.80 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Click (CPC)</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">1.93%</span>
+                    <span class="kpi-box__lbl">CTR</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">233,347</span>
+                    <span class="kpi-box__lbl">Impressions</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">173,550</span>
+                    <span class="kpi-box__lbl">Reach</span>
+                  </div>
+                </div>
+
+                <div class="case-details">
+                  <div class="case-block">
+                    <h4>Goals</h4>
+                    <p>Acquire high-quality customer inquiries within daily budget while maintaining maximum cost efficiency.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Strategy</h4>
+                    <ul>
+                      <li><strong>Laser-Intent Targeting:</strong> Filtered low-quality traffic for premium buyers.</li>
+                      <li><strong>Ad-Frequency Control:</strong> Sustained 1.93% preventing fatigue.</li>
+                    </ul>
+                  </div>
+                  <div class="case-impact">
+                    <h4>Business Impact</h4>
+                    <p>Delivered 622 premium buyers with an ultra-low cost by scaling high-ticket targeting.</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 3. Alnourted -->
+              <article class="case-card" data-category="steel">
+                <div class="case-card__head">
+                  <div>
+                    <span class="case-card__index">Case Study 03</span>
+                    <h3 class="case-card__title">Alnourted Messaging Campaign</h3>
+                  </div>
+                  <div class="case-card__spend">
+                    <span>Spend</span>
+                    <strong>2,725.94 EGP</strong>
+                  </div>
+                </div>
+
+                <div class="case-kpis">
+                  <div class="kpi-box kpi-box--highlight">
+                    <span class="kpi-box__val">458</span>
+                    <span class="kpi-box__lbl">Messaging Conversations</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">5.95 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Message</span>
+                    <span class="kpi-box__note">Extremely low for the steel sector</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">1.00 EGP</span>
+                    <span class="kpi-box__lbl">Flat Cost Per Click (CPC)</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">2.05%</span>
+                    <span class="kpi-box__lbl">CTR</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">132,390</span>
+                    <span class="kpi-box__lbl">Impressions</span>
+                  </div>
+                </div>
+
+                <div class="case-details">
+                  <div class="case-block">
+                    <h4>Goals</h4>
+                    <p>Generate high-intent, ready-to-convert client inquiries while maintaining business efficiency.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Strategy</h4>
+                    <ul>
+                      <li><strong>Precise Steel Targeting:</strong> Filtered irrelevant traffic for high-intent customers.</li>
+                      <li><strong>Cost Optimization:</strong> Controlled delivery to maintain efficiency.</li>
+                    </ul>
+                  </div>
+                  <div class="case-impact">
+                    <h4>Business Impact</h4>
+                    <p>Acquired 458 premium buyers with ultra-low cost by scaling industrial targeting.</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 4. Brahima Interior Design -->
+              <article class="case-card" data-category="design">
+                <div class="case-card__head">
+                  <div>
+                    <span class="case-card__index">Case Study 04</span>
+                    <h3 class="case-card__title">Brahima Interior Design Campaign</h3>
+                  </div>
+                  <div class="case-card__spend">
+                    <span>Spend</span>
+                    <strong>4,659.96 EGP</strong>
+                  </div>
+                </div>
+
+                <div class="case-kpis">
+                  <div class="kpi-box kpi-box--highlight">
+                    <span class="kpi-box__val">650</span>
+                    <span class="kpi-box__lbl">Messaging Conversations</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">7.17 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Message</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">21.79 EGP</span>
+                    <span class="kpi-box__lbl">CPM</span>
+                    <span class="kpi-box__note">Exceptional brand visibility</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">2.21%</span>
+                    <span class="kpi-box__lbl">CTR</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">213,899</span>
+                    <span class="kpi-box__lbl">Impressions</span>
+                  </div>
+                </div>
+
+                <div class="case-details">
+                  <div class="case-block">
+                    <h4>Goals</h4>
+                    <p>Capture premium client inquiries for luxury design services while keeping acquisition optimized.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Strategy</h4>
+                    <ul>
+                      <li><strong>Demographic Fine-Tuning:</strong> Filtered irrelevant clicks for affluent property owners.</li>
+                      <li><strong>Ad-Delivery Maintenance:</strong> Controlled campaign frequency.</li>
+                    </ul>
+                  </div>
+                  <div class="case-impact">
+                    <h4>Business Impact</h4>
+                    <p>Acquired 650 premium buyers with an ultra-low cost by scaling strict filtration &amp; stable CTR.</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 5. STEEL HOUSE Co. -->
+              <article class="case-card" data-category="steel">
+                <div class="case-card__head">
+                  <div>
+                    <span class="case-card__index">Case Study 05</span>
+                    <h3 class="case-card__title">STEEL HOUSE Co.</h3>
+                  </div>
+                  <div class="case-card__spend">
+                    <span>Spend</span>
+                    <strong>3,665.18 EGP</strong>
+                  </div>
+                </div>
+
+                <div class="case-kpis">
+                  <div class="kpi-box kpi-box--highlight">
+                    <span class="kpi-box__val">448</span>
+                    <span class="kpi-box__lbl">Messaging Conversations</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">8.18 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Message</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">0.99 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Click (CPC)</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">2.29%</span>
+                    <span class="kpi-box__lbl">CTR</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">161,369</span>
+                    <span class="kpi-box__lbl">Impressions</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">124,879</span>
+                    <span class="kpi-box__lbl">Reach</span>
+                  </div>
+                </div>
+
+                <div class="case-details">
+                  <div class="case-block">
+                    <h4>Goals</h4>
+                    <p>Secure high-converting customer leads and scale sales conversations while keeping acquisition optimized.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Strategy</h4>
+                    <ul>
+                      <li><strong>Niche Audience Segmentation:</strong> Filtered irrelevant traffic for serious steel buyers.</li>
+                      <li><strong>Ad-Fatigue Prevention:</strong> Controlled campaign frequency to maintain stable CTR.</li>
+                    </ul>
+                  </div>
+                  <div class="case-impact">
+                    <h4>Business Impact</h4>
+                    <p>Acquired 448 intent prospects with ultra-low cost by scaling industrial targeting.</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 6. 304 Steel -->
+              <article class="case-card" data-category="steel">
+                <div class="case-card__head">
+                  <div>
+                    <span class="case-card__index">Case Study 06</span>
+                    <h3 class="case-card__title">304 Steel Campaign</h3>
+                  </div>
+                  <div class="case-card__spend">
+                    <span>Spend</span>
+                    <strong>2,978.31 EGP</strong>
+                  </div>
+                </div>
+
+                <div class="case-kpis">
+                  <div class="kpi-box kpi-box--highlight">
+                    <span class="kpi-box__val">313</span>
+                    <span class="kpi-box__lbl">Messaging Conversations</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">9.52 EGP</span>
+                    <span class="kpi-box__lbl">Cost Per Message</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">1.57</span>
+                    <span class="kpi-box__lbl">CPC</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">2.42%</span>
+                    <span class="kpi-box__lbl">CTR</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">143,952</span>
+                    <span class="kpi-box__lbl">Impressions</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-box__val">91,348</span>
+                    <span class="kpi-box__lbl">Reach</span>
+                  </div>
+                </div>
+
+                <div class="case-details">
+                  <div class="case-block">
+                    <h4>Goals</h4>
+                    <p>Maximize premium steel inquiries and scale messaging conversations while keeping acquisition strictly optimized.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Strategy</h4>
+                    <ul>
+                      <li><strong>Granular Market Targeting:</strong> Filtered irrelevant traffic for premium steel buyers.</li>
+                      <li><strong>Creative Resonance Management:</strong> Controlled campaign frequency to maintain stable CTR.</li>
+                    </ul>
+                  </div>
+                  <div class="case-impact">
+                    <h4>Business Impact</h4>
+                    <p>Generated 313 intent inquiries with ultra-low cost by scaling industrial targeting.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. CONTACT & FOOTER -->
+        <section class="section contact-section" id="contact">
+          <div class="container">
+            <div class="contact-card">
+              <div class="contact-card__intro">
+                <p class="eyebrow">Get In Touch</p>
+                <h2 class="section-title">
+                  Ready to Scale Your Next Campaign?
+                </h2>
+                <div class="contact-industries">
+                  <span class="contact-industries__label">Industries:</span>
+                  <div class="industry-pills">
+                    <span>Real Estate</span>
+                    <span>Interior Design</span>
+                    <span>Industrial &amp; Steel</span>
+                    <span>E-commerce</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-channels">
+                <div class="contact-item">
+                  <span class="contact-item__label">Phone</span>
+                  <div class="contact-item__row">
+                    <a href="tel:01287535999" class="contact-item__value">01287535999</a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="01287535999"
+                      aria-label="Copy phone number"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-item__label">Email</span>
+                  <div class="contact-item__row">
+                    <a href="mailto:aminesseily99@gmail.com" class="contact-item__value">
+                      aminesseily99@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="aminesseily99@gmail.com"
+                      aria-label="Copy email address"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-item__label">Professional Profile</span>
+                  <div class="contact-item__row">
+                    <a
+                      href="#linkedin-placeholder"
+                      class="contact-item__value contact-item__link"
+                      data-temp-link="linkedin"
+                    >
+                      LinkedIn Profile
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <span class="brand">AMIN</span>
+            <span class="footer-role">Performance Marketing</span>
+          </div>
+          <p class="footer-credit">Designed by Alaa Esseily - UI/UX designer .</p>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./app.js"></script>
+    <script src="./ui.js"></script>
+  </body>
+</html>
